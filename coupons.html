@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Coupons</title>
+    <link rel="stylesheet" href="coupons.css">
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+
+
+    <nav class="navbar upnav navbar-expand-lg navbar-light fixed-top">
+        <a class="navbar-brand" href="#">
+            <img src="images/Logo (2).png" alt="EWay" class="img-fluid logoimg">
+        </a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <form class="form-inline mx-auto">
+                <div class="input-group">
+                    <input class="form-control searchbar" type="search" placeholder="Search" aria-label="Search">
+                    <div class="input-group-append">
+                        <button class="btn btn-outline-light gobtn" type="submit">Go</button>
+                    </div>
+                </div>
+            </form>
+            <ul class="navbar-nav ml-auto topnav">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="./order.html">Orders</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="./cart.html"><i class="fas fa-shopping-cart"></i>Cart<img src="images/Vector(5).png"
+                            class="img-fluid cartimg" alt=""></a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="./profile.html"><img src="kidssectionimg/Person Icon.png" class="img-fluid personimg"
+                            style="padding: 0px 5px;"> My Account </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link btn btn-light signinbtn" href="#" style="font-weight:600;">Log Out</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="bottompanel">
+        <div class="bottomnav">
+            <ul style="margin-bottom: 0;">
+                <li><a href="./men.html">Men</a></li>
+                <li><a href="./women.html">Women</a></li>
+                <li><a href="./babykids.html">Baby&Kids</a></li>
+                <li><a href="./seller.html">Sell</a></li>
+                <li><a href="./contactus.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </section>
+
+
+
+    <section class="maincontent">
+        <div class="profilemain">
+            <button class="btn btn-toggle" onclick="toggleSidebar()">☰</button>
+            <aside class="sidebar" id="sidebar">
+                <div class="profile">
+                    <span style="font-size: 24px; font-weight: 500;"><img src="profileimg/Person Icon.png" alt=""> Hi Shreyash</span>
+                </div>
+                <div class="asidecontent">
+                    <nav>
+                        <ul class="profilelist">
+                            <li><a href="./profile.html">Profile Information</a></li>
+                            <li><a href="./order.html">My Orders</a></li>
+                            <li><a href="./coupons.html">My Coupons</a></li>
+                            <li><a href="./wishlist.html">My Wishlist</a></li>
+                            <li><a href="#">Logout</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </aside>
+
+
+
+            <main class="content">
+                <h1
+                    style="text-align: center ;margin: 20px 0px; font-size: 40px; font-weight: 500; color: rgba(222, 14, 147, 1); margin-bottom: 20px;padding: 20px 0px;">
+                    My Coupons</h1>
+
+                <div class="couponmain">
+
+                    <div class="coupon">
+                        <div class="left">
+                            <h3>Extra 5% Off</h3>
+                            <p>Get extra 5% Off on orders above ₹990</p>
+                        </div>
+                        <div class="right">
+                            <span>Valid till 31 Aug, 2022</span>
+                            <a href="#">T&C Apply</a>
+                        </div>
+                    </div>
+
+                    <div class="coupon">
+                        <div class="left">
+                            <h3>₹100 Off on UPI Transactions</h3>
+                            <p>Get extra ₹100 Off with UPI Transactions</p>
+                        </div>
+                        <div class="right">
+                            <span>Valid till 31 Aug, 2022</span>
+                            <a href="#">T&C Apply</a>
+                        </div>
+                    </div>
+
+                    <div class="coupon">
+                        <div class="left">
+                            <h3>Extra 15% Off</h3>
+                            <p>Get extra 15% Off on orders above ₹990 </p>
+                        </div>
+                        <div class="right">
+                            <span>Valid till 31 Aug, 2022</span>
+                            <a href="#">T&C Apply</a>
+                        </div>
+                    </div>
+
+                    <div class="coupon">
+                        <div class="left">
+                            <h3>Extra 25% Off</h3>
+                            <p>Get extra 25% Off on orders above ₹1000 on Kids Wear </p>
+                        </div>
+                        <div class="right">
+                            <span>Valid till 31 Aug, 2022</span>
+                            <a href="#">T&C Apply</a>
+                        </div>
+                    </div>
+
+                    <div class="coupon">
+                        <div class="left">
+                            <h3>Extra ₹100 Off on Women Ethnic Wear</h3>
+                            <p>Get extra ₹100 on orders above ₹700 on Women Ethnic Wear </p>
+                        </div>
+                        <div class="right">
+                            <span>Valid till 31 Aug, 2022</span>
+                            <a href="#">T&C Apply</a>
+                        </div>
+                    </div>
+
+                    <div class="coupon">
+                        <div class="left">
+                            <h3>Extra 50% Off</h3>
+                            <p>Get extra 50% Off on orders above ₹1990 </p>
+                        </div>
+                        <div class="right">
+                            <span>Valid till 31 Aug, 2022</span>
+                            <a href="#">T&C Apply</a>
+                        </div>
+                    </div>
+
+                    <div class="coupon">
+                        <div class="left">
+                            <h3>Extra 5% Off</h3>
+                            <p>Get extra 5% Off on orders above ₹990</p>
+                        </div>
+                        <div class="right">
+                            <span>Valid till 31 Aug, 2022</span>
+                            <a href="#">T&C Apply</a>
+                        </div>
+                    </div>
+                    </div>
+            
+            </main>
+        </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+    <footer>
+        <section class="footer-section">
+            <div class="footermain">
+                <div class="left-footer">
+                    <h2>Get To Know Us</h2>
+                    <ul class="footerlist">
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">About US</a></li>
+                    </ul>
+                </div>
+
+                <div class="middle-footer">
+                    <h2>Follow Us</h2>
+                    <ul class="footerlist">
+                        <li><a href="#"><img src="images/Facebook(1).png" alt="">Facebook</a></li>
+                        <li><a href="#"><img src="images/Vector(3).png" alt=""> Twitter</a></li>
+                        <li><a href="#"><img src="images/Vector(4).png" alt=""> Linkedin</a></li>
+                    </ul>
+                </div>
+
+                <div class="right-footer">
+                    <h2>Let Us Help You</h2>
+                    <ul class="footerlist">
+                        <li><a href="#">Covid 19</a></li>
+                        <li><a href="#">Your Account</a></li>
+                        <li><a href="#">Shipping Rates & Policies</a></li>
+                        <li><a href="#">Returns & Replacements</a></li>
+                        <li><a href="#">Manage you content and Devices</a></li>
+                        <li><a href="#">Assistant</a></li>
+                        <li><a href="#">Help</a></li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <div class="copyrightdiv">
+                <div class="leftcopy">
+                    <p>Conditions of Use</p>
+                </div>
+
+                <div class="middlecopy">
+                    <p>Privacy Notice</p>
+                </div>
+
+                <div class="rightcopy">
+                    <p>Mulberry © 2020-2022, Mulberry.app or its affiliates. All Rights Reserved</p>
+                </div>
+
+            </div>
+        </section>
+    </footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+<script>
+    function toggleSidebar() {
+        var sidebar = document.getElementById("sidebar");
+        sidebar.classList.toggle("active");
+    }
+</script>
+
+
+</body>
+
+</html>

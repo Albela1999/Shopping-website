@@ -1,0 +1,294 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins";
+}
+
+/* Navbar */
+.navbar {
+    background: linear-gradient(180deg, #DE0E93 -18.24%, #64055F 126.35%);
+}
+
+.logoimg {
+    padding: 0px 20px;
+}
+
+.navbar-brand {
+    padding: 5px 10px 5px 30px;
+}
+
+.gobtn {
+    background: rgba(255, 181, 230, 1) !important;
+    border-radius: 0px 5px 5px 0px;
+    padding: 0px 20px;
+}
+
+.topnav {
+    font-size: 22px;
+}
+
+.navbar-brand img {
+    margin-right: 10px;
+}
+
+.nav-link {
+    color: white !important;
+    margin-right: 80px;
+}
+
+.nav-link:hover {
+    color: #ffebee !important;
+}
+
+.signinbtn {
+    background: linear-gradient(180deg, #EE68C1 -34.21%, #AF0D90 292.11%);
+    font-size: 22px;
+    font-weight: 500;
+    border: none !important;
+    padding: 10px 40px !important;
+    border-radius: 15px;
+}
+
+.signinbtn:hover {
+    background-color: #ffc1e3;
+    color: #d81b60;
+}
+
+.searchbar {
+    width: 400px !important;
+}
+
+.cartimg {
+    padding: 0px 15px;
+}
+
+
+/* Bottom Panel */
+
+.bottomnav {
+    margin-top: 100px;
+    position: sticky;
+    background: linear-gradient(182.41deg, #EE68C1 -15.45%, #AF0D90 288.33%);
+}
+
+.bottomnav ul {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 150px;
+    padding: 0px 20px;
+}
+
+.bottomnav ul li {
+    list-style: none;
+    padding: 40px 20px;
+
+}
+
+.bottomnav ul li a {
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: 500;
+    color: white;
+}
+
+
+
+
+/* FooterSection */
+
+.footer-section{
+    background: linear-gradient(180deg, #DE0E93 -32.22%, #64055F 144.51%);
+    padding: 40px 0px;
+
+}
+
+.footermain{
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 0px;
+    text-align: left;
+    flex-wrap: wrap;
+    
+}
+
+.footerlist{
+    list-style: none;
+    color: white;
+    
+}
+
+.footerlist li{
+    padding: 10px 0px;
+    margin-left: -25px;
+}
+
+.footerlist li a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    font-weight: 500;
+   
+}
+.footerlist li a img{
+   padding: 0px 6px 0px 0px;
+   
+}
+
+
+.footermain h2{
+    color: white;
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.copyrightdiv{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.copyrightdiv p{
+    font-size: 18px;
+    font-weight: 500;
+    color: white;
+}
+
+.footerlist li a{
+    margin-left: 25px !important;
+}
+
+
+
+@media only screen and (max-width: 450px) {
+
+    .orderbtn button{
+        padding: 10px 60px !important;
+    }
+    .bottomnav ul{
+        gap: 0;
+    }
+
+    .bottomnav ul li {
+        list-style: none;
+        padding: 16px 5px;
+      }
+
+
+  
+    .footermain{
+        flex-direction: column;
+        padding: 0px 0px 0px 10px;
+        margin-left: 30px;
+    }
+
+    .footermain li{
+        margin-left: 0px;
+    }
+
+    .copyrightdiv{
+        margin: 20px 0px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .searchbar {
+        width: 50% !important;
+    }
+
+    .btn-light {
+
+        padding: 10px 20px;
+    }
+
+    .bottomnav ul {
+        gap: 12px;
+    }
+
+    .navbar{
+        display: flex;
+        justify-content: space-around !important;
+    }
+
+    .orderplace-div{
+        padding: 10px;
+    }
+
+
+
+}
+
+@media only screen and (min-device-width: 768px) and (max-device-width: 900px) {
+
+   
+
+    .bottomnav ul {
+        gap: 12px;
+    }
+
+}
+
+
+
+
+
+
+
+.orderplacemain{
+    margin-bottom: 50px;
+}
+
+
+
+.orderplace-div h1{
+    color:rgba(222, 14, 147, 1);
+    font-size: 42px;
+    font-weight: 600;
+
+}
+.orderplacemain{
+    display: flex;
+    justify-content: center;
+
+}
+
+.orderplace-div{
+    width: 1400px;
+    height: 870px;
+    box-shadow: 0px 20px 50px 0px rgba(0, 0, 0, 0.25);
+    margin: 30px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.orderplace-div p{
+    font-size: 32px;
+    color: rgba(222, 14, 147, 1);
+    font-weight: 500;
+    padding: 20px 0px;
+    
+}
+
+.ordercontent{
+    
+    text-align: center;
+}
+
+.orderbtn button{
+    border: none;
+    background: linear-gradient(180deg, #0C09B5 -198.21%, #B307CF 141.96%);
+    font-size: 20px;
+    font-weight: 500;
+    color: white;
+    padding: 10px 110px;
+    margin: 60px 0px;
+    border-radius: 20px;
+
+}

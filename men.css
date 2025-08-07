@@ -1,0 +1,461 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins";
+}
+
+/* Navbar */
+.navbar {
+    background: linear-gradient(180deg, #DE0E93 -18.24%, #64055F 126.35%);
+}
+
+.logoimg {
+    padding: 0px 20px;
+}
+
+.navbar-brand {
+    padding: 5px 10px 5px 30px;
+}
+
+.gobtn {
+    background: rgba(255, 181, 230, 1) !important;
+    border-radius: 0px 5px 5px 0px;
+    padding: 0px 20px;
+}
+
+.topnav {
+    font-size: 22px;
+}
+
+.navbar-brand img {
+    margin-right: 10px;
+}
+
+.nav-link {
+    color: white !important;
+    margin-right: 80px;
+}
+
+.nav-link:hover {
+    color: #ffebee !important;
+}
+
+.signinbtn {
+    background: linear-gradient(180deg, #EE68C1 -34.21%, #AF0D90 292.11%);
+    font-size: 22px;
+    font-weight: 500;
+    border: none !important;
+    padding: 10px 40px !important;
+    border-radius: 15px;
+}
+
+.signinbtn:hover {
+    background-color: #ffc1e3;
+    color: #d81b60;
+}
+
+.searchbar {
+    width: 400px !important;
+}
+
+.cartimg {
+    padding: 0px 15px;
+}
+
+
+/* Bottom Panel */
+
+.bottomnav {
+    margin-top: 100px;
+    position: sticky;
+    background: linear-gradient(182.41deg, #EE68C1 -15.45%, #AF0D90 288.33%);
+}
+
+.bottomnav ul {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 150px;
+    padding: 0px 20px;
+}
+
+.bottomnav ul li {
+    list-style: none;
+    padding: 40px 20px;
+
+}
+
+.bottomnav ul li a {
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: 500;
+    color: white;
+}
+
+.topbreadcrumb{
+    padding: 20px 0px !important ;
+}
+
+/* kids deal section */
+
+.deals{
+    margin: 50px 0px;
+    background-image: url(./kidssectionimg/Group\ 4.png);
+    background-repeat: no-repeat;
+    background-position-y: bottom;
+    background-size: 100% 40%;
+}
+
+#deals-heading{
+    text-align: left;
+    padding: 20px 20px;
+    font-size: 40px;
+    font-weight: 600;
+    color: #DE0E93;
+}
+
+.deals-cards{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 20px 50px;
+    border: 0.8px solid rgba(185, 185, 185, 0.57);
+}
+
+.deals-card{
+    box-shadow: 0px 4px 20px 0px rgba(146, 138, 138, 0.2);
+    padding: 0px 20px;
+    margin-bottom: 20px;
+    background-color: white;
+    border-radius: 20px;
+    
+
+}
+
+
+.imgvector{
+    background-color: white;
+    display: flex;
+    align-items: flex-start;
+    padding: 10px;
+    border: 0.8px solid rgba(185, 185, 185, 0.57);
+}
+
+.deals-time{
+    text-align: center;
+    color: #b745d9;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+#deal-1{
+    font-size: 24px;
+    font-weight: 600;
+    color: #3A3A3A;
+}
+
+#deal-bh{
+    font-size: 20px;
+    font-weight: 600;
+    color: #06A14E;
+}
+
+#deal-p{
+    color: #989898;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+#deal_2-heading{
+    color: #989898;
+    font-size: 18px;
+    font-weight: 500;
+
+}
+
+#deal_3-heading{
+    font-size: 24px;
+    font-weight: 600;
+    color: #3A3A3A;
+
+}
+
+#deal_3_offer{
+    font-size: 20px;
+    font-weight: 600;
+    color: #06A14E;
+
+}
+
+#deal_3_p{
+    color: #989898;
+    font-size: 18px;
+    font-weight: 500;
+
+}
+
+#deal_4_p{
+    color: #989898;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+#deal_4_heading{
+    font-size: 24px;
+    font-weight: 600;
+    color: #3A3A3A;
+
+}
+
+#deal_4_offer{
+    font-size: 20px;
+    font-weight: 600;
+    color: #06A14E;
+
+}
+
+
+/* Top Selling Section */
+
+.topselling{
+    background-image: url(./kidssectionimg/Layer\ 1\(1\)-overlay\(1\).png);
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+
+.sellingcards{
+    display: flex;
+    justify-content: center;
+    padding: 50px 0px;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.topselling-div h2{
+ font-size: 32px;
+ font-weight: 700;
+ text-align: left;
+ margin: 0px 0px 20px 240px;
+ padding-top: 30px;
+ color: rgba(222, 14, 147, 1);
+
+}
+
+/* Small Img Section */
+
+#smallimgheading{
+font-size: 32px;
+ font-weight: 700;
+ text-align: left;
+ margin: 40px 0px 20px 240px;
+ padding-top: 30px;
+ color: rgba(222, 14, 147, 1);
+
+}
+
+.smallimg-div{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 30px 30px;
+
+}
+
+/* Store Offer Div */
+.store{
+    margin: 100px 0px;
+    background-image: url(./kidssectionimg/Group\(2\).png);
+    background-position-y: 86%;
+    background-repeat: no-repeat;
+}
+.storeoffersdiv{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.storeoffer-div a img{
+    padding-bottom: 160px;
+
+}
+
+
+/* Rectangle Image section */
+
+.rectimg{
+    margin: 70px 0px;
+    padding: 0px 40px;
+}
+
+.rectimages{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.rectimages img{
+    max-width: 540px;
+}
+
+
+
+/* FooterSection */
+
+.footer-section{
+    background: linear-gradient(180deg, #DE0E93 -32.22%, #64055F 144.51%);
+    padding: 40px 0px;
+
+}
+
+.footermain{
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 0px;
+    text-align: left;
+    flex-wrap: wrap;
+    
+}
+
+.footerlist{
+    list-style: none;
+    color: white;
+    
+}
+
+.footerlist li{
+    padding: 10px 0px;
+    margin-left: -25px;
+}
+
+.footerlist li a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    font-weight: 500;
+   
+}
+.footerlist li a img{
+   padding: 0px 6px 0px 0px;
+   
+}
+
+
+.footermain h2{
+    color: white;
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.copyrightdiv{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.copyrightdiv p{
+    font-size: 18px;
+    font-weight: 500;
+    color: white;
+}
+
+
+
+
+@media only screen and (max-width: 450px) {
+
+    .deals{
+        background-size: cover;
+    }
+    .topselling-div h2{
+        margin-left: 0;
+        text-align: center;
+    }
+
+    #smallimgheading{
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .rectimages img{
+        max-width: 100%;
+    }
+
+    .store{
+        background-size: cover;
+    }
+
+    .storeoffer-div a img{
+        padding-bottom: 60px;
+        padding: 0px 20px;
+    
+    }
+
+
+
+
+    .footermain{
+        flex-direction: column;
+        padding: 0px 0px 0px 10px;
+        margin-left: 30px;
+    }
+
+    .footermain li{
+        margin-left: 0px;
+    }
+
+    .copyrightdiv{
+        margin: 20px 0px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .searchbar {
+        width: 50% !important;
+    }
+
+    .btn-light {
+
+        padding: 10px 20px;
+    }
+
+    .bottomnav ul {
+        gap: 12px;
+    }
+
+    .bottomnav ul li {
+        list-style: none;
+        padding: 16px 5px;
+      }
+
+    .navbar{
+        display: flex;
+        justify-content: space-around !important;
+    }
+
+
+}
+
+@media only screen and (min-device-width: 768px) and (max-device-width: 900px) {
+
+    .sidenav {
+        top: 23%;
+
+    }
+
+    .bottomnav ul {
+        gap: 12px;
+    }
+
+}
+
+
+
